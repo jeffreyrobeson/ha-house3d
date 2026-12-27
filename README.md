@@ -190,3 +190,7 @@ shows that white, clamped to its own range.
 ## License
 
 [MIT](LICENSE).
+
+## Home Suite
+
+户型 3D 展示与装修设计站点（su.dawinai.com）源码与部署文档见 [home-suite/](home-suite/README.md)。

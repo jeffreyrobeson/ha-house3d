@@ -1,0 +1,5 @@
+[
+ {"id":"aojing","advanced":"aojing.html","name":"傲璟86方06单元","nameEn":"Aojing Unit 06 · 86 m²","layout":"三房两卫","layoutEn":"3 bedrooms · 2 bathrooms","area":86,"designer":"aojing-06.html","reference":"reference-aojing06.jpg","storage":"suite-huxing-aojing06-v1","note":"用户称86方，原图标注约85㎡","noteEn":"Source drawing: approx. 85 m²"},
+ {"id":"custom85","advanced":"custom85.html","name":"85㎡两房两卫","nameEn":"85 m² · 2 bedrooms","layout":"两房两卫","layoutEn":"2 bedrooms · 2 bathrooms","area":85,"designer":"custom-85.html","reference":"reference-85.jpg","storage":"suite-huxing-custom85-v1","note":"景观阳台 · 入户花园","noteEn":"Balcony · entrance garden"},
+ {"id":"plan135","advanced":"index.html","name":"钧明城3-1801单元","nameEn":"Junming City · Unit 3-1801","layout":"五房两卫","layoutEn":"5 bedrooms · 2 bathrooms","area":135,"designer":"plan135.html","reference":"reference-135.jpg","storage":"suite-huxing-plan135-v1","note":"新增 · 图纸标注套内135㎡，近似重建","noteEn":"New · source states 135 m² internal area; approximate"}
+]

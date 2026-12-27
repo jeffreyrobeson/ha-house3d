@@ -1,0 +1,680 @@
+{
+  "version": 1,
+  "name": "傲璟86方06单元",
+  "wallHeight": 2.8,
+  "interiorWallHeight": 1.25,
+  "camera": {
+    "azimuth": 25,
+    "elevation": 52
+  },
+  "outdoorTemp": 24,
+  "north": 0,
+  "rooms": [
+    {
+      "id": "master",
+      "name": "主卧",
+      "rect": [
+        3.519,
+        -0.205,
+        5.236,
+        3.173
+      ],
+      "floor": "walnut"
+    },
+    {
+      "id": "master_entry",
+      "name": "主卧入口",
+      "rect": [
+        4.199,
+        2.968,
+        1.156,
+        1.791
+      ],
+      "floor": "walnut",
+      "partOf": "master",
+      "hidden": true
+    },
+    {
+      "id": "bed2",
+      "name": "卧室二",
+      "rect": [
+        5.355,
+        2.968,
+        3.4,
+        2.661
+      ],
+      "floor": "oak"
+    },
+    {
+      "id": "bed3",
+      "name": "卧室三",
+      "rect": [
+        5.355,
+        5.629,
+        3.4,
+        2.525
+      ],
+      "floor": "oak"
+    },
+    {
+      "id": "mbath",
+      "name": "主卫",
+      "rect": [
+        1.394,
+        3.054,
+        2.805,
+        1.705
+      ],
+      "floor": "tile"
+    },
+    {
+      "id": "bath",
+      "name": "客卫",
+      "rect": [
+        1.394,
+        4.759,
+        2.805,
+        1.655
+      ],
+      "floor": "tile"
+    },
+    {
+      "id": "kitchen",
+      "name": "厨房",
+      "rect": [
+        1.394,
+        6.414,
+        2.805,
+        2.184
+      ],
+      "floor": "stone"
+    },
+    {
+      "id": "hall",
+      "name": "过道",
+      "rect": [
+        4.199,
+        4.759,
+        1.156,
+        3.839
+      ],
+      "floor": "stone"
+    },
+    {
+      "id": "dining",
+      "name": "餐厅 / 玄关",
+      "rect": [
+        0.119,
+        9.109,
+        5.236,
+        2.355
+      ],
+      "floor": "stone"
+    },
+    {
+      "id": "dining_extra",
+      "name": "餐厅通道",
+      "rect": [
+        1.394,
+        8.598,
+        3.961,
+        0.511
+      ],
+      "floor": "stone",
+      "partOf": "dining",
+      "hidden": true
+    },
+    {
+      "id": "living",
+      "name": "客厅",
+      "rect": [
+        5.355,
+        8.154,
+        3.4,
+        3.31
+      ],
+      "floor": "oak"
+    },
+    {
+      "id": "balcony",
+      "name": "阳台",
+      "rect": [
+        8.755,
+        5.629,
+        1.394,
+        5.835
+      ],
+      "floor": "tile"
+    }
+  ],
+  "openings": [
+    {
+      "type": "door",
+      "from": [
+        4.505,
+        4.759
+      ],
+      "to": [
+        5.27,
+        4.759
+      ]
+    },
+    {
+      "type": "door",
+      "from": [
+        3.315,
+        3.054
+      ],
+      "to": [
+        4.131,
+        3.054
+      ]
+    },
+    {
+      "type": "door",
+      "from": [
+        4.199,
+        5.374
+      ],
+      "to": [
+        4.199,
+        6.192
+      ]
+    },
+    {
+      "type": "door",
+      "from": [
+        5.355,
+        4.776
+      ],
+      "to": [
+        5.355,
+        5.51
+      ]
+    },
+    {
+      "type": "door",
+      "from": [
+        5.355,
+        7.182
+      ],
+      "to": [
+        5.355,
+        7.949
+      ]
+    },
+    {
+      "type": "open",
+      "from": [
+        4.199,
+        6.977
+      ],
+      "to": [
+        4.199,
+        8.291
+      ]
+    },
+    {
+      "type": "open",
+      "from": [
+        4.335,
+        8.598
+      ],
+      "to": [
+        5.27,
+        8.598
+      ]
+    },
+    {
+      "type": "open",
+      "from": [
+        5.355,
+        9.178
+      ],
+      "to": [
+        5.355,
+        10.986
+      ]
+    },
+    {
+      "type": "door",
+      "from": [
+        0.119,
+        10.355
+      ],
+      "to": [
+        0.119,
+        11.259
+      ]
+    },
+    {
+      "type": "door",
+      "from": [
+        8.755,
+        8.768
+      ],
+      "to": [
+        8.755,
+        10.389
+      ]
+    },
+    {
+      "type": "window",
+      "from": [
+        3.91,
+        -0.205
+      ],
+      "to": [
+        5.44,
+        -0.205
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    },
+    {
+      "type": "window",
+      "from": [
+        3.519,
+        -0.017
+      ],
+      "to": [
+        3.519,
+        0.58
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    },
+    {
+      "type": "window",
+      "from": [
+        8.755,
+        3.309
+      ],
+      "to": [
+        8.755,
+        5.237
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    },
+    {
+      "type": "window",
+      "from": [
+        10.149,
+        6.209
+      ],
+      "to": [
+        10.149,
+        10.645
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    },
+    {
+      "type": "window",
+      "from": [
+        0.935,
+        11.464
+      ],
+      "to": [
+        7.395,
+        11.464
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    },
+    {
+      "type": "window",
+      "from": [
+        1.394,
+        5.101
+      ],
+      "to": [
+        1.394,
+        6.107
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    },
+    {
+      "type": "window",
+      "from": [
+        1.394,
+        6.892
+      ],
+      "to": [
+        1.394,
+        8.222
+      ],
+      "sill": 0.65,
+      "head": 2.4
+    }
+  ],
+  "furniture": [
+    {
+      "type": "bed",
+      "pos": [
+        6.97,
+        1.058
+      ],
+      "rot": 0,
+      "width": 1.5
+    },
+    {
+      "type": "wardrobe",
+      "pos": [
+        3.927,
+        1.774
+      ],
+      "rot": 90,
+      "width": 1.5
+    },
+    {
+      "type": "bed",
+      "pos": [
+        7.327,
+        4.196
+      ],
+      "rot": 0,
+      "width": 1.2
+    },
+    {
+      "type": "wardrobe",
+      "pos": [
+        5.746,
+        3.668
+      ],
+      "rot": 90,
+      "width": 1.1
+    },
+    {
+      "type": "bed",
+      "pos": [
+        7.412,
+        6.653
+      ],
+      "rot": -90,
+      "width": 1.05
+    },
+    {
+      "type": "sofa",
+      "pos": [
+        6.851,
+        8.785
+      ],
+      "rot": 0,
+      "width": 2.25
+    },
+    {
+      "type": "coffeeTable",
+      "pos": [
+        6.851,
+        9.877
+      ],
+      "rot": 0
+    },
+    {
+      "type": "tvStand",
+      "pos": [
+        6.8,
+        11.122
+      ],
+      "rot": 180,
+      "width": 1.6
+    },
+    {
+      "type": "diningSet",
+      "pos": [
+        3.4,
+        9.877
+      ],
+      "rot": 90,
+      "width": 1.2
+    },
+    {
+      "type": "toilet",
+      "pos": [
+        2.465,
+        3.565
+      ],
+      "rot": 0
+    },
+    {
+      "type": "vanity",
+      "pos": [
+        1.785,
+        4.026
+      ],
+      "rot": 90,
+      "width": 0.6
+    },
+    {
+      "type": "toilet",
+      "pos": [
+        2.465,
+        5.271
+      ],
+      "rot": 0
+    },
+    {
+      "type": "vanity",
+      "pos": [
+        1.785,
+        5.732
+      ],
+      "rot": 90,
+      "width": 0.6
+    },
+    {
+      "type": "kitchen",
+      "pos": [
+        1.836,
+        7.489
+      ],
+      "rot": 90,
+      "width": 1.2
+    },
+    {
+      "type": "plant",
+      "pos": [
+        9.435,
+        6.585
+      ],
+      "rot": 0
+    },
+    {
+      "type": "sideboard",
+      "pos": [
+        1.615,
+        11.122
+      ],
+      "rot": 180,
+      "width": 1.5
+    }
+  ],
+  "lights": [
+    {
+      "id": "master.ceiling",
+      "name": "主卧吸顶灯",
+      "room": "master",
+      "type": "ceiling",
+      "pos": [
+        6.137,
+        1.381
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_master"
+      }
+    },
+    {
+      "id": "bed2.ceiling",
+      "name": "卧室二吸顶灯",
+      "room": "bed2",
+      "type": "ceiling",
+      "pos": [
+        7.055,
+        4.298
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_bed2"
+      }
+    },
+    {
+      "id": "bed3.ceiling",
+      "name": "卧室三吸顶灯",
+      "room": "bed3",
+      "type": "ceiling",
+      "pos": [
+        7.055,
+        6.891
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_bed3"
+      }
+    },
+    {
+      "id": "mbath.ceiling",
+      "name": "主卫吸顶灯",
+      "room": "mbath",
+      "type": "ceiling",
+      "pos": [
+        2.796,
+        3.906
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_mbath"
+      }
+    },
+    {
+      "id": "bath.ceiling",
+      "name": "客卫吸顶灯",
+      "room": "bath",
+      "type": "ceiling",
+      "pos": [
+        2.796,
+        5.587
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_bath"
+      }
+    },
+    {
+      "id": "kitchen.ceiling",
+      "name": "厨房吸顶灯",
+      "room": "kitchen",
+      "type": "ceiling",
+      "pos": [
+        2.796,
+        7.506
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_kitchen"
+      }
+    },
+    {
+      "id": "hall.ceiling",
+      "name": "过道吸顶灯",
+      "room": "hall",
+      "type": "ceiling",
+      "pos": [
+        4.777,
+        6.679
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_hall"
+      }
+    },
+    {
+      "id": "dining.ceiling",
+      "name": "餐厅 / 玄关吸顶灯",
+      "room": "dining",
+      "type": "ceiling",
+      "pos": [
+        2.737,
+        10.287
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_dining"
+      }
+    },
+    {
+      "id": "living.ceiling",
+      "name": "客厅吸顶灯",
+      "room": "living",
+      "type": "ceiling",
+      "pos": [
+        7.055,
+        9.809
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_living"
+      }
+    },
+    {
+      "id": "balcony.ceiling",
+      "name": "阳台吸顶灯",
+      "room": "balcony",
+      "type": "ceiling",
+      "pos": [
+        9.452,
+        8.546
+      ],
+      "capabilities": [
+        "brightness",
+        "temp"
+      ],
+      "link": {
+        "service": "homeassistant",
+        "id": "light.aojing_balcony"
+      }
+    }
+  ],
+  "acs": [],
+  "scenes": [],
+  "description": "据用户提供的6#低区85-06图近似重建；用户称86方，原图约85㎡。墙厚、高度与朝向为示意，非施工数据。"
+}
